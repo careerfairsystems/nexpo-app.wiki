@@ -2,8 +2,6 @@
 
 ## Overview
 
-## Paths
-
 ## GET /api/awss3/{documentName}
 
 _Parameters_
