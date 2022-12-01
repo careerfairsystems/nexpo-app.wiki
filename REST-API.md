@@ -2,7 +2,7 @@
 
 ## Overview
 
-## GET /api/awss3/{documentName}
+### GET /api/awss3/{documentName}
 
 _Parameters_
 
@@ -21,7 +21,7 @@ _Responses_
 Code Description Links
 200 Success No Links
 ```
-## DELETE /api/awss3/{documentName}
+### DELETE /api/awss3/{documentName}
 
 _Parameters_
 
@@ -40,7 +40,7 @@ _Responses_
 Code Description Links
 200 Success No Links
 ```
-## POST /api/awss3/{name}
+### POST /api/awss3/{name}
 
 _Parameters_
 
